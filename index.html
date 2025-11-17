@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Saints: Dominic Savio & John Bosco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      background: #122242;
+      color: #f9f6f2;
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 20px 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    h2 {
+      font-size: 2em;
+      color: #7ebaf3;
+      margin-bottom: 12px;
+      position: relative;
+      padding-bottom: 6px;
+      font-weight: 700;
+    }
+    /* Colored underline under heading */
+    h2::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 4px;
+      width: 60px;
+      background-color: #fbc060;
+      border-radius: 2px;
+    }
+    .section {
+      background: #122242;
+      padding: 24px 18px;
+      border-radius: 18px;
+      box-shadow: 0 8px 28px #0b224980;
+      margin-bottom: 28px;
+      text-align: justify;
+    }
+    img {
+      display: block;
+      max-width: 160px;
+      height: 196px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 4px solid #7ebaf3;
+      margin: 0 auto 20px auto;
+      box-shadow: 0 6px 22px #3a539a80;
+    }
+    .caption {
+      font-size: 1em;
+      color: #f6deae;
+      text-align: center;
+      margin-bottom: 18px;
+      font-style: italic;
+      letter-spacing: 0.1em;
+    }
+    p {
+      font-size: 1.15em;
+      line-height: 1.7;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+    .read-more-btn {
+      display: inline-block;
+      font-family: 'Georgia', serif;
+      font-size: 1.05em;
+      background-color: #1a326a;
+      color: #fbc060;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 26px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px #5179d770;
+      letter-spacing: 0.15em;
+      margin-top: 8px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .read-more-btn:hover {
+      background-color: #fbc060;
+      color: #1a326a;
+      box-shadow: 0 6px 18px #fbcc6280;
+    }
+    /* Hidden text initially */
+    .more-text {
+      display: none;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="section">
+      <h2>Don Bosco</h2>
+      <img src="JOHN BOSCO.jpg" alt="St John Bosco" />
+      <div class="caption">St. John Bosco</div>
+      <p>
+        John Bosco, the father and friend of youth, was born on August 16, 1815, in a peasant family in the little hamlet of Becchi, some 20 kilometers from Turin, Italy.
+      </p>
+      <div class="more-text" id="more1">
+        <p>
+          When John was only two years old his father, Francis Bosco passed away. His grief stricken mother, Margaret Occiena Bosco, had a harrowing time to bring him up. To complete his education John had to do his share of work on the family farm and study during his spare time. Working as a servant, teaching, assisting a tailor, doing chores for a blacksmith and keeping score at a billiard table were some of the things he did in order to pay for his food, lodging and tuition while at school. In due course John entered the seminary and was ordained a priest on June 5, 1841. From then on he was known as Don Bosco (Father Bosco).
+        </p>
+        <p>
+          Don Bosco's work for boys started with one boy, a mason's apprentice. Soon this boy brought others and the number of Don Bosco's friends multiplied. He gave them facilities for games and taught them their religion. Don Bosco called his method of education the Preventive System, based on REASON, RELIGION and KINDNESS. He told his disciples that education was to be based on love, on selfless service for the mental, emotional, moral and spiritual growth of the pupils.
+        </p>
+      </div>
+      <button class="read-more-btn" onclick="toggleText('more1', this)">Read More</button>
+    </section>
+
+    <section class="section">
+      <h2>St. Dominic Savio</h2>
+      <img src="ST DOMINIC.png" alt="St Dominic Savio" />
+      <div class="caption">St. Dominic Savio</div>
+      <p>
+        Dominic Savio (Italian: Domenico Savio; April 2, 1842 – March 9, 1857) was an Italian adolescent student of Saint John Bosco.
+      </p>
+      <div class="more-text" id="more2">
+        <p>
+          He was in the boarding house of Don Bosco when he became ill and died at the age of 14. His teacher, John Bosco, had very high regard for Savio, and wrote a biography of his young student, The Life of Dominic Savio. This volume, along with other accounts of him, were critical factors in his cause for sainthood. Despite the fact that many people considered him to have died at too young an age – fourteen – to be considered for sainthood, he was considered eligible for such singular honour on the basis of his having displayed "heroic virtue" in his everyday life.
+        </p>
+        <p>
+          He is the only saint of his age group, which includes Maria Goretti (age 11) and Ponticus of Lyons (age 15), who was declared to be a saint not on the basis of his having been a martyr, but on the basis of having lived what was seen as a holy life. He was canonised a Saint on June 12, 1954 by Pope Pius XII, making him the youngest non-martyr to be canonised in the Catholic Church.
+        </p>
+      </div>
+      <button class="read-more-btn" onclick="toggleText('more2', this)">Read More</button>
+    </section>
+  </div>
+
+  <script>
+    function toggleText(id, btn) {
+      const moreText = document.getElementById(id);
+      if (moreText.style.display === "block") {
+        moreText.style.display = "none";
+        btn.textContent = "Read More";
+      } else {
+        moreText.style.display = "block";
+        btn.textContent = "Read Less";
+      }
+    }
+  </script>
+</body>
+</html>
